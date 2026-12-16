@@ -1,6 +1,8 @@
 # Hi!
 
-See my CV at https://egasimus.github.io/ or have a browse through some of my personal research projects:
+I'm a software engineer with over a decade of experience in the Web and FOSS ecosystems.
+
+My CV is available at https://egasimus.github.io/; some other things I've worked on are listed below.
 
 ## Rust
 
@@ -35,11 +37,13 @@ See my CV at https://egasimus.github.io/ or have a browse through some of my per
 
 |Created|Updated|What|Why|
 |-------|-------|----|-----------|
-|![](https://img.shields.io/github/created-at/egasimus/postmelodic?color=123&label=)|![](https://img.shields.io/github/last-commit/egasimus/postmelodic?color=123&label=)|[postmelodic](https://github.com/egasimus/postmelodic)| A musical instrument that chopped samples and let you juggle them over OSC. Another early project I'm proud of accomplishing, even though it seems to have succumbed to bitrot since. Pen and paper helped immensely to keep the threading straight.|
+|![](https://img.shields.io/github/created-at/egasimus/postmelodic?color=123&label=)|![](https://img.shields.io/github/last-commit/egasimus/postmelodic?color=123&label=)|[postmelodic](https://github.com/egasimus/postmelodic)| A musical instrument that chops samples and lets you juggle them over [OSC](https://en.wikipedia.org/wiki/Open_Sound_Control). An early low-level project I'm rather proud of - even though it seems to have succumbed to bitrot since I last looked at it.) Pen and paper helped immensely to keep the pthreads straight around [JACK](https://jackaudio.org/)'s lock-free ringbuffer.|
 
 * See [my source repo list](https://github.com/egasimus?tab=repositories&q=&type=source&language=&sort=) for more things I haven't documented here yet.
 
-# Paradigmatic inspirations
+# Paradigms and inspirations
+
+Some resources I find notable.
 
 * [Naur85: Programming as Theory Building](https://pablo.rauzy.name/dev/naur1985programming.pdf)
 * [What AI users intentionally overlook](https://whynoai.info/)
