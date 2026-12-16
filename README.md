@@ -2,7 +2,7 @@
 
 I'm a software engineer with over a decade of experience in the Web and FOSS ecosystems.
 
-My CV is available at https://egasimus.github.io/; some other things I've worked on are listed below.
+My CV is available at https://egasimus.github.io/; some things I've worked on are also listed below:
 
 ## Rust
 
