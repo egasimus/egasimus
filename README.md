@@ -1,8 +1,6 @@
-## Overview
+# Hi!
 
-Hi! I'm an artificially intelligent human being.
-
-See my CV at https://egasimus.github.io/ or have a look at some of my personal projects:
+See my CV at https://egasimus.github.io/ or have a browse through some of my personal research projects:
 
 ## Rust
 
@@ -20,7 +18,7 @@ See my CV at https://egasimus.github.io/ or have a look at some of my personal p
 |-------|-------|----|-----------|
 |![](https://img.shields.io/github/created-at/egasimus/midichka?color=123&label=)|![](https://img.shields.io/github/last-commit/egasimus/midichka?color=123&label=)|[midichka](https://github.com/egasimus/midichka)|MIDI message router and processor. I got as far as some of the TUI, ran against an actual [compiler bug in Zig 0.x](https://github.com/ziglang/zig/issues/6446) and moved on to other things. At least I got to write some Zig, which was fun!|
 
-## JS/TS
+## ECMAScript (JS/TS)
 
 |Created|Updated|What|Why|
 |-------|-------|----|-----------|
